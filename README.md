@@ -165,4 +165,4 @@ graph is given to every algorithm.
 
 ## AI Use
 
-AI (CHATGPT) was used to help understand how some algorithms worked in detail, and to understand the LaTeX formatting. Grammarly was also used for grammatical errors. All the work was done by us.
+ChatGPT was used for general clarification while learning how some algorithms work, and for guidance on LaTeX formatting. Grammarly was used to check for grammatical errors. AI was not used to produce the analysis, interpretation, or conclusions. All implementation, code, and writing were done by us.
