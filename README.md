@@ -83,23 +83,24 @@ src/
 tests/                small hand-checked tests for the algorithms
 results/
   results.csv         full experiment results (1,200 rows)
-  *.png               charts made by plots.py
-paper/                the final paper (ACM format)
-slides/               the presentation slides
+  plots/
+    *.png               charts made by plots.py
+Applied_algorithm_research_paper.pdf   the final paper (ACM format)
+Online Bipartite Matching - COMP 9060 Presentation (Final).pdf   the presentation slides
 requirements.txt      Python dependencies
 ```
 
 ## Dependencies
 
 - Python
-- matplotlib (only used by `src/plots.py` — everything else is Python standard library)
+- matplotlib & Pandas  (only used by `src/plots.py` — everything else is Python standard library)
 
 All dependencies are listed in `requirements.txt`.
 
 ## Setup
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/Applied-Algorithm/comp9060-online-bipartite-matching.git
 cd comp9060-online-bipartite-matching
 pip install -r requirements.txt
 ```
@@ -125,8 +126,8 @@ Run one algorithm on a generated graph:
 ```python
 from src import generators, greedy
 
-adj, arrival_order = generators.generate("sparse", 50, seed=1)
-matching, size = greedy.run(adj, arrival_order, 50, seed=1, capacity=1)
+adj, arrival_order, n_right = generators.generate(50,"sparse", seed=1)
+matching, size = greedy.run(adj, arrival_order, n_right, seed=1, capacity=1)
 print(size)
 ```
 
